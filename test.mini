@@ -1,0 +1,7 @@
+int main (){
+// initialization of 3 variables
+int x = 5;
+int y = 10;
+int z = 15;
+return z;
+}
